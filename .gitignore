@@ -1,0 +1,71 @@
+# =========================
+# Node modules
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+logs
+*.log
+
+# =========================
+# Runtime data
+# =========================
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# =========================
+# Coverage directory
+# =========================
+coverage/
+
+# =========================
+# Build folders
+# =========================
+build/
+dist/
+.next/
+out/
+
+# =========================
+# React build files
+# =========================
+frontend/build/
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor directories
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# MongoDB database files (if local)
+# =========================
+/data/db/
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
